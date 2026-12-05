@@ -2,6 +2,22 @@
 
 Windows 多屏延时截图与录屏工具。主界面使用 WebView2 + HTML/CSS/JS，后端使用 Python、Win32、DXGI/BitBlt/Pillow 和 ffmpeg。
 
+## 效果图
+
+### 录制主界面
+
+![录制主界面](docs/images/main-recording.png)
+
+### 合成视频
+
+![合成视频](docs/images/compose-video.png)
+
+### 迷你悬浮窗
+
+<p align="center">
+  <img src="docs/images/mini-window.png" alt="迷你悬浮窗" width="506">
+</p>
+
 ## 主要功能
 
 - DXGI 或 CPU 抓取，由用户手动选择，失败时绝不自动回退。
