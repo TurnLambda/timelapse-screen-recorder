@@ -1,0 +1,47 @@
+# Local/runtime data
+config.json
+*.log
+*.pid
+TIMELAPSE_DATA_DIR/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Build/release artifacts
+dist/
+*.zip
+/延时屏录器.exe
+/build/
+/launcher_build/
+
+# Development-only files and old prototypes
+_dev/
+兼容性修复清单_给开发机agent.md
+ui_proto/
+app_web.py
+dxgigrab.py
+dpi_cross.py
+timelapse.py
+timelapse_gui*.py
+ui_ctk.py
+ui_dark.py
+ui_theme.py
+icons/
+
+# Unused/raw icon iterations
+icon_raw.png
+icon_render.png
+icon.ico
+icon.svg
+icon_aurora*
+icon_screenrecorder_raw.png
+icon_screenrecorder_v11.ico
+
+# Editors
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,18 @@
+{
+  "interval": 2.0,
+  "quality": 85,
+  "resolution": "1080p",
+  "save_format": "jpg",
+  "capture": "dxgi",
+  "screens": [1, 2, 3],
+  "output_dir": "",
+  "session_root": "",
+  "theme_mode": "aurora",
+  "background_mode": "theme",
+  "background_path": "",
+  "background_blur": 0,
+  "background_dim": 5,
+  "glass_blur": 10,
+  "record_cursor": true,
+  "web_window": {"width": 1120, "height": 1100}
+}
